@@ -1,4 +1,4 @@
-## Example Project Demonstration from The Drivers in this Repo
+## Example Project Demonstration Using The Drivers in this Repo
 
 ### HC-SR04 Ultrasonic Distance Measurement & Proximity Alarm
 
