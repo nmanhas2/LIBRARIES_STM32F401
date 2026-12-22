@@ -4,7 +4,9 @@
 
 A demonstration of the integrated STM32F401RE application running on physical hardware.
 
-**[Watch the project demonstration on YouTube](https://www.youtube.com/shorts/Wgn61qhm3fI)**
+[![STM32F401RE Ultrasonic Distance Measurement Demonstration](https://img.youtube.com/vi/Wgn61qhm3fI/hqdefault.jpg)](https://www.youtube.com/shorts/Wgn61qhm3fI)
+
+*Click the image to watch the hardware demonstration.*
 
 The demonstration showcases the ultrasonic ranging system operating with the STM32F401RE, combining custom peripheral drivers for signal measurement, distance calculation, LCD output, and proximity alert functionality.
 
